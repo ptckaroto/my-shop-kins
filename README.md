@@ -16,4 +16,3 @@
 
 ## Автор
 Тарасова Полина Алексеевна, ВЕБ-25-1
-https://ptckaroto.github.io/my-shop-kins/ - pages !!!
